@@ -77,7 +77,9 @@ Approval must be provided **as a comment to this issue**.
 - [ ] 4.3 DRAGEN uploaded to BI S3 bucket: 
 
     `s3://bi-tmcp-cbsp-cbmed-validation-ctdna-liquid/data/cbmed_tso500_ctdna/`
-- [ ] 4.4 BI informed of completed upload
+- [ ] 4.4 File structure verified by independent person: `CBmed employee`
+- [ ] 4.5 Checksums verified: `CBmed employee`
+- [ ] 4.6 BI informed of completed upload
 
 ## 5. Comments
 

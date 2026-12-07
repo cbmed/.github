@@ -62,7 +62,9 @@ Approval must be provided **as a comment to this issue**.
 - [ ] 4.2 Flowcell data uploaded to BI S3 bucket: 
 
     `s3://bi-tmcp-cbsp-cbmed-validation-ctdna-liquid/data/cbmed_rnaseq_ctdna/`
-- [ ] 4.3 BI informed of completed upload & checksum verification
+- [ ] 4.3 File structure verified by independent person: `CBmed employee`
+- [ ] 4.4 Checksums verified: `CBmed employee`
+- [ ] 4.5 BI informed of completed upload & checksum verification
 
 ## 5. Analysis on BI Seqera platform
 

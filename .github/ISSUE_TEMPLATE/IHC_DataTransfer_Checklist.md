@@ -46,6 +46,8 @@ https://github.com/cbmed/IT_ops_documentation/wiki/Upload-to-AWS-S3-buckets
 ## 2. Quality Control & Metadata generation
 
 - [ ] 2.1 Sample metadata generated
+      - Validation against the project-specific compliance schema.
+      - Validation against the sponsor-provided JSON schema.
 - [ ] 2.2 Stain metadata generated
 - [ ] 2.3 Checked folder structure according to BI cloud transfer agreement 
 
@@ -73,7 +75,7 @@ Approval must be provided **as a comment to this issue**.
 
 - [ ] 4.3 File structure verified by independent person: `CBmed employee`
 - [ ] 4.4 Checksums verified: `CBmed employee`
-- [ ] 4.5 BI informed of completed upload
+- [ ] 4.6 BI informed of completed upload
 
     - Employee: `CBmed employee`
     - Date: `DD. MM. YYYY`

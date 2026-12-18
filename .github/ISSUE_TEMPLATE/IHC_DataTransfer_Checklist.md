@@ -76,7 +76,7 @@ Approval must be provided **as a comment to this issue**.
     `s3://bi-tmcp-cbsp-study-<study_id>/data/<assay_type>/`
     `s3://bi-tmcp-cbsp-study-<study_id>/data/<assay_type>/`
 
-- [ ] 4.3 File structure verified by independent person: `CBmed employee`
+- [ ] 4.3 Uploaded file structure according to transfer specifications verified by independent person: `CBmed employee`
 - [ ] 4.4 Checksums verified: `CBmed employee`
 - [ ] 4.6 BI informed of completed upload
 
